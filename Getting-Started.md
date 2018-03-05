@@ -6,7 +6,7 @@ https://nodejs.org/en/
 Download from Google Play Store or App Store on your mobile device.
 ## Globally Install Expo Locally
 In the command line run the following command
->npm install exp --global
+>sudo npm install exp --global
 ## Run Project
 ### Start Expo Host Locally
 >exp start
